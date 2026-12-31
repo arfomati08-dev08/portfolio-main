@@ -39,14 +39,16 @@ jobs:
         run: |
           npx ng build --configuration production --base-href "$BASE_HREF"
           DIST_DIR=$(find dist -maxdepth 3 -name "index.html" -printf '%h\n' | head -n 1)
+          test -n "$DIST_DIR"
           cp "$DIST_DIR/index.html" "$DIST_DIR/404.html"
+          ls -la "$DIST_DIR"
           echo "DIST_DIR=$DIST_DIR" >> "$GITHUB_ENV"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ env.DIST_DIR }}
 
