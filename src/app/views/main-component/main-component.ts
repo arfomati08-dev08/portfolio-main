@@ -64,7 +64,7 @@ previewErrors: Record<string, boolean> = {};
       group: 'Webs',
       badgeClass: 'bg-info text-dark',
       previewLabel: 'Libros · Cómics · Cine · Juegos',
-      previewUrl: 'assets/previews/chroma-wcag.png',
+      previewUrl: 'assets/previews/searcher.png',
       description:
         'Explorador unificado para libros, cómics, series, películas y videojuegos con filtros cruzados y vista de detalle.',
       tags: ['Angular', 'APIs', 'TypeScript'],
