@@ -25,8 +25,7 @@ export class MainComponent {
   currentYear = new Date().getFullYear();
   activeFilter: PortfolioFilter = 'Todos';
 
-  // Sustituye TU_USUARIO por tu usuario real de GitLab
-  readonly gitlabProfileUrl = 'https://gitlab.com/TU_USUARIO';
+  readonly gitlabProfileUrl = 'https://github.com/arfomati08-dev08';
 
   readonly projects: PortfolioProject[] = [
     {
@@ -52,7 +51,7 @@ export class MainComponent {
       description:
         'Generador de paletas armónicas con bloqueo por swatch, regeneración con barra espaciadora, ratios AA/AAA en vivo y exportación a variables CSS o JSON.',
       tags: ['Angular', 'WCAG 2.1', 'Color Engine'],
-      url: 'https://TU_USUARIO.gitlab.io/chroma-wcag-studio/',
+      url: 'https://arfomati08-dev08.github.io/palette-generator/',
       ctaLabel: 'Abrir Studio'
     },
     {
@@ -65,7 +64,7 @@ export class MainComponent {
       description:
         'Explorador unificado para libros, cómics, series, películas y videojuegos con filtros cruzados y vista de detalle.',
       tags: ['Angular', 'APIs', 'TypeScript'],
-      url: 'https://TU_USUARIO.gitlab.io/media-finder/',
+      url: 'https://arfomati08-dev08.github.io/media-searcher/',
       ctaLabel: 'Visitar Web'
     },
     {
@@ -78,7 +77,7 @@ export class MainComponent {
       description:
         'Panel de visualización de datos espaciales con enfoque en lectura rápida, tarjetas métricas y exploración interactiva.',
       tags: ['Angular', 'Data Viz', 'REST API'],
-      url: 'https://TU_USUARIO.gitlab.io/nasa-dashboard/',
+      url: 'https://arfomati08-dev08.github.io/space-telemetry/',
       ctaLabel: 'Ver Demo'
     },
     {
@@ -91,7 +90,7 @@ export class MainComponent {
       description:
         'Consulta interactiva de elementos químicos con organización visual por grupos y ficha de propiedades.',
       tags: ['Angular', 'CSS Grid', 'TypeScript'],
-      url: 'https://TU_USUARIO.gitlab.io/periodic-table/',
+      url: 'https://arfomati08-dev08.github.io/periodic-table/',
       ctaLabel: 'Ver Demo'
     },
     {
@@ -104,7 +103,7 @@ export class MainComponent {
       description:
         'Constructor de equipos para Dragon Ball: Sparking! ZERO con gestión de slots y base preparada para compartir/guardar builds.',
       tags: ['Angular', 'Game Tool', 'State'],
-      url: 'https://TU_USUARIO.gitlab.io/sparking-zero-team-builder/',
+      url: 'https://arfomati08-dev08.github.io/game-team-builder/',
       ctaLabel: 'Probar Builder'
     }
   ];
