@@ -25,7 +25,7 @@ export interface PortfolioProject {
 export class MainComponent {
   currentYear = new Date().getFullYear();
   activeFilter: PortfolioFilter = 'Todos';
-
+previewErrors: Record<string, boolean> = {};
   readonly gitlabProfileUrl = 'https://github.com/arfomati08-dev08';
 
   readonly projects: PortfolioProject[] = [
