@@ -9,6 +9,7 @@ export interface PortfolioProject {
   group: 'Webs' | 'Juegos';
   badgeClass: string;
   previewLabel: string;
+  previewUrl: string;
   description: string;
   tags: string[];
   url: string;
@@ -35,6 +36,7 @@ export class MainComponent {
       group: 'Webs',
       badgeClass: 'bg-info text-dark',
       previewLabel: 'CRUD · Transacciones · Balance',
+      previewUrl: '',
       description:
         'Tienda friki dinámica con Cloud Firestore: multi-categoría, hasta 4 fotos, límite por compra, descuento transaccional de stock, auditoría de cambios y gráfico de balance.',
       tags: ['Angular', 'Firestore', 'TypeScript', 'Bootstrap'],
@@ -48,6 +50,7 @@ export class MainComponent {
       group: 'Webs',
       badgeClass: 'bg-primary',
       previewLabel: 'WCAG 2.1 · CSS/JSON',
+      previewUrl: 'assets/previews/palette.png',
       description:
         'Generador de paletas armónicas con bloqueo por swatch, regeneración con barra espaciadora, ratios AA/AAA en vivo y exportación a variables CSS o JSON.',
       tags: ['Angular', 'WCAG 2.1', 'Color Engine'],
@@ -61,6 +64,7 @@ export class MainComponent {
       group: 'Webs',
       badgeClass: 'bg-info text-dark',
       previewLabel: 'Libros · Cómics · Cine · Juegos',
+      previewUrl: 'assets/previews/chroma-wcag.png',
       description:
         'Explorador unificado para libros, cómics, series, películas y videojuegos con filtros cruzados y vista de detalle.',
       tags: ['Angular', 'APIs', 'TypeScript'],
@@ -74,6 +78,7 @@ export class MainComponent {
       group: 'Webs',
       badgeClass: 'bg-warning text-dark',
       previewLabel: 'Telemetría & Datos Espaciales',
+      previewUrl: 'assets/previews/telemetry.png',
       description:
         'Panel de visualización de datos espaciales con enfoque en lectura rápida, tarjetas métricas y exploración interactiva.',
       tags: ['Angular', 'Data Viz', 'REST API'],
@@ -87,6 +92,7 @@ export class MainComponent {
       group: 'Webs',
       badgeClass: 'bg-warning text-dark',
       previewLabel: 'Elementos & Propiedades',
+      previewUrl: 'assets/previews/periodic.png',
       description:
         'Consulta interactiva de elementos químicos con organización visual por grupos y ficha de propiedades.',
       tags: ['Angular', 'CSS Grid', 'TypeScript'],
@@ -100,6 +106,7 @@ export class MainComponent {
       group: 'Juegos',
       badgeClass: 'bg-danger',
       previewLabel: 'Roster & Composición',
+      previewUrl: 'assets/previews/sparking.png',
       description:
         'Constructor de equipos para Dragon Ball: Sparking! ZERO con gestión de slots y base preparada para compartir/guardar builds.',
       tags: ['Angular', 'Game Tool', 'State'],
