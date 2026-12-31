@@ -35,7 +35,7 @@ jobs:
 
       - name: Build Angular
         env:
-          BASE_HREF: /portofolio-main/
+          BASE_HREF: /portfolio-main/
         run: |
           npx ng build --configuration production --base-href "$BASE_HREF"
           DIST_DIR=$(find dist -maxdepth 3 -name "index.html" -printf '%h\n' | head -n 1)
